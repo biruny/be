@@ -1,0 +1,177 @@
+/* ============================================================
+   BlogForge — Dark Mode Overrides
+   Applied via [data-theme="dark"] on <html>
+   ============================================================ */
+
+[data-theme="dark"] {
+  --color-bg             : #0f172a;
+  --color-bg-alt         : #1e293b;
+  --color-bg-card        : #1e293b;
+  --color-border         : #334155;
+  --color-border-focus   : var(--color-primary);
+
+  --color-text           : #cbd5e1;
+  --color-text-muted     : #94a3b8;
+  --color-text-light     : #475569;
+
+  --color-heading        : #f1f5f9;
+  --color-link           : #818cf8;
+  --color-link-hover     : #a5b4fc;
+
+  --shadow-card          : 0 2px 12px rgba(0,0,0,.3);
+  --shadow-sm            : 0 1px 2px rgba(0,0,0,.3);
+  --shadow-md            : 0 4px 6px -1px rgba(0,0,0,.3), 0 2px 4px -2px rgba(0,0,0,.3);
+  --shadow-lg            : 0 10px 15px -3px rgba(0,0,0,.35), 0 4px 6px -4px rgba(0,0,0,.3);
+  --shadow-xl            : 0 20px 25px -5px rgba(0,0,0,.4), 0 8px 10px -6px rgba(0,0,0,.3);
+}
+
+/* Header */
+[data-theme="dark"] .site-header {
+  background: rgba(15,23,42,0.95);
+  border-color: var(--color-border);
+}
+
+/* Nav active state */
+[data-theme="dark"] .nav-link:hover,
+[data-theme="dark"] .nav-link.active {
+  background: rgba(79,70,229,0.2);
+}
+
+/* Nav dropdown */
+[data-theme="dark"] .nav-dropdown { background: var(--color-bg-card); border-color: var(--color-border); }
+
+/* Mobile menu */
+[data-theme="dark"] .mobile-menu { background: var(--color-bg-card); border-color: var(--color-border); }
+
+/* Hero */
+[data-theme="dark"] .hero {
+  background: linear-gradient(135deg, rgba(79,70,229,0.12) 0%, rgba(118,75,162,0.12) 50%, rgba(240,147,251,0.06) 100%);
+}
+[data-theme="dark"] .hero-eyebrow { background: rgba(79,70,229,0.2); border-color: rgba(99,102,241,0.4); }
+
+/* Cards */
+[data-theme="dark"] .card { border-color: var(--color-border); }
+
+/* Search overlay */
+[data-theme="dark"] .search-overlay { background: rgba(0,0,0,0.8); }
+[data-theme="dark"] .search-box { background: var(--color-bg-card); border-color: var(--color-border); }
+[data-theme="dark"] .search-box-inner { background: var(--color-bg); border-color: var(--color-border); }
+[data-theme="dark"] .search-box-inner input { color: var(--color-text); }
+
+/* Sidebar widgets */
+[data-theme="dark"] .sidebar-widget { border-color: var(--color-border); }
+[data-theme="dark"] .widget-header  { background: rgba(255,255,255,0.04); border-color: var(--color-border); }
+
+/* About widget */
+[data-theme="dark"] .social-link-twitter   { background: rgba(29,155,240,0.15); }
+[data-theme="dark"] .social-link-facebook  { background: rgba(24,119,242,0.15); }
+[data-theme="dark"] .social-link-instagram { background: rgba(225,48,108,0.15); }
+[data-theme="dark"] .social-link-youtube   { background: rgba(255,0,0,0.15);    }
+[data-theme="dark"] .social-link-linkedin  { background: rgba(10,102,194,0.15); }
+
+/* Categories widget */
+[data-theme="dark"] .category-item { border-color: var(--color-border); }
+[data-theme="dark"] .category-item-count { background: rgba(255,255,255,0.07); }
+
+/* Tags */
+[data-theme="dark"] .tag { background: rgba(255,255,255,0.06); border-color: var(--color-border); color: var(--color-text-muted); }
+
+/* Category cards */
+[data-theme="dark"] .category-card { background: rgba(255,255,255,0.04); border-color: var(--color-border); }
+[data-theme="dark"] .category-name { color: var(--color-text); }
+
+/* Post author bar */
+[data-theme="dark"] .post-author-bar { background: var(--color-bg-alt); border-color: var(--color-border); }
+
+/* Post hero excerpt */
+[data-theme="dark"] .post-hero-excerpt { border-color: var(--color-primary); }
+
+/* Post content */
+[data-theme="dark"] .post-content blockquote { background: linear-gradient(135deg, rgba(79,70,229,0.15), rgba(99,102,241,0.08)); }
+[data-theme="dark"] .post-content pre { background: #0d1117; }
+[data-theme="dark"] .post-content code { background: rgba(255,255,255,0.08); color: #a5b4fc; }
+
+/* Post tags & share */
+[data-theme="dark"] .post-tags-share { background: var(--color-bg-alt); border-color: var(--color-border); }
+[data-theme="dark"] .share-copy      { background: var(--color-bg-alt); border-color: var(--color-border); color: var(--color-text-muted); }
+
+/* Like bar */
+[data-theme="dark"] .post-like-bar { background: var(--color-bg-alt); border-color: var(--color-border); }
+[data-theme="dark"] .like-btn      { background: var(--color-bg-card); border-color: var(--color-border); }
+[data-theme="dark"] .like-btn.liked { background: rgba(239,68,68,0.15); border-color: rgba(252,165,165,0.3); }
+
+/* Author bio */
+[data-theme="dark"] .author-bio-card { background: var(--color-bg-alt); border-color: var(--color-border); }
+
+/* Comment bubbles */
+[data-theme="dark"] .comment-bubble { background: var(--color-bg-alt); border-color: var(--color-border); }
+
+/* Forms */
+[data-theme="dark"] .form-input,
+[data-theme="dark"] .form-textarea,
+[data-theme="dark"] .form-select {
+  background: var(--color-bg-alt);
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+[data-theme="dark"] .form-input::placeholder,
+[data-theme="dark"] .form-textarea::placeholder { color: var(--color-text-light); }
+
+/* Newsletter sidebar */
+[data-theme="dark"] .newsletter-widget { /* gradient already handles it */ }
+
+/* About page */
+[data-theme="dark"] .about-hero { background: linear-gradient(135deg, rgba(79,70,229,0.15) 0%, rgba(118,75,162,0.15) 100%); }
+[data-theme="dark"] .skill-bar  { background: rgba(255,255,255,0.1); }
+
+/* Contact page */
+[data-theme="dark"] .contact-info-card { background: var(--color-bg-alt); border-color: var(--color-border); }
+[data-theme="dark"] .contact-method-icon { background: var(--color-bg-card); border-color: var(--color-border); }
+[data-theme="dark"] .contact-form-card { background: var(--color-bg-card); border-color: var(--color-border); }
+
+/* Category page */
+[data-theme="dark"] .category-header { background: var(--color-bg-alt); border-color: var(--color-border); }
+[data-theme="dark"] .filter-btn { background: var(--color-bg-alt); border-color: var(--color-border); }
+
+/* Pagination */
+[data-theme="dark"] .page-btn { background: var(--color-bg-alt); border-color: var(--color-border); }
+[data-theme="dark"] .page-btn:hover { background: var(--color-bg-card); }
+
+/* Footer */
+[data-theme="dark"] .site-footer { background: #020617; }
+
+/* Breadcrumb */
+[data-theme="dark"] .breadcrumb-item { color: var(--color-text-muted); }
+
+/* Section header */
+[data-theme="dark"] .section-header { border-color: var(--color-border); }
+
+/* Dark mode toggle icon swap */
+[data-theme="dark"] .icon-sun  { display: block; }
+[data-theme="dark"] .icon-moon { display: none;  }
+.icon-sun { display: none;  }
+.icon-moon { display: block; }
+
+/* Badge adjustments */
+[data-theme="dark"] .badge-primary   { background: rgba(79,70,229,0.2);  color: #a5b4fc; }
+[data-theme="dark"] .badge-secondary { background: rgba(6,182,212,0.2);  color: #67e8f9; }
+[data-theme="dark"] .badge-accent    { background: rgba(245,158,11,0.2); color: #fcd34d; }
+[data-theme="dark"] .badge-success   { background: rgba(16,185,129,0.2); color: #6ee7b7; }
+
+/* Reading progress */
+[data-theme="dark"] .reading-progress {
+  background: linear-gradient(90deg, #818cf8 0%, #67e8f9 100%);
+}
+
+/* Toast */
+[data-theme="dark"] .toast { background: var(--color-bg-card); border: 1px solid var(--color-border); }
+
+/* Scroll bar */
+[data-theme="dark"] ::-webkit-scrollbar       { width: 8px; }
+[data-theme="dark"] ::-webkit-scrollbar-track  { background: var(--color-bg); }
+[data-theme="dark"] ::-webkit-scrollbar-thumb  { background: #334155; border-radius: 4px; }
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+/* Selection */
+[data-theme="dark"] ::selection { background: rgba(79,70,229,0.35); color: #f1f5f9; }
+::selection { background: rgba(79,70,229,0.15); color: var(--color-heading); }

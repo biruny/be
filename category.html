@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all technology articles on BlogForge — in-depth guides, tutorials, and opinions.">
+  <title>Technology — BlogForge</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✍️</text></svg>">
+</head>
+<body>
+
+<div class="reading-progress" id="reading-progress" style="display:none"></div>
+
+<!-- ── HEADER ─────────────────────────────────────────────── -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="site-logo" aria-label="BlogForge Home">
+      <div class="logo-icon" aria-hidden="true">✍</div>
+      BlogForge
+    </a>
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html"    class="nav-link">Home</a>
+      <div class="nav-item">
+        <a href="category.html" class="nav-link active">Categories ▾</a>
+        <div class="nav-dropdown" role="menu">
+          <a href="category.html?cat=technology" role="menuitem">💻 Technology</a>
+          <a href="category.html?cat=design"     role="menuitem">🎨 Design</a>
+          <a href="category.html?cat=business"   role="menuitem">📈 Business</a>
+          <a href="category.html?cat=lifestyle"  role="menuitem">🌿 Lifestyle</a>
+          <a href="category.html?cat=travel"     role="menuitem">✈️ Travel</a>
+          <a href="category.html?cat=food"       role="menuitem">🍳 Food</a>
+        </div>
+      </div>
+      <a href="about.html"   class="nav-link">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="search-btn" id="search-btn" aria-label="Open search">🔍</button>
+      <button class="theme-btn"  id="theme-btn"  aria-label="Toggle dark mode">
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+        <span class="icon-sun"  aria-hidden="true">☀️</span>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm" style="margin-left:0.5rem;">Subscribe</a>
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <a href="index.html"    class="nav-link">🏠 Home</a>
+  <a href="category.html" class="nav-link">🗂️ Categories</a>
+  <a href="about.html"    class="nav-link">👤 About</a>
+  <a href="contact.html"  class="nav-link">📬 Contact</a>
+</nav>
+
+<div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
+  <div class="search-box">
+    <div class="search-box-inner">
+      <span>🔍</span>
+      <input type="search" id="search-input" placeholder="Search articles…" autocomplete="off" aria-label="Search">
+      <button id="search-close" aria-label="Close search">✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── CATEGORY HEADER ────────────────────────────────────── -->
+<div class="category-header">
+  <div class="container">
+    <div class="category-header-icon">💻</div>
+    <h1 class="category-header-title">Technology</h1>
+    <p class="category-header-desc">
+      In-depth guides, opinions, and tutorials on software development, AI, web standards, and the tools shaping our digital world.
+    </p>
+    <p class="category-header-count">48 articles · Updated weekly</p>
+  </div>
+</div>
+
+<!-- ── MAIN ───────────────────────────────────────────────── -->
+<main id="main-content" class="main-layout">
+  <div class="container">
+    <div class="layout-with-sidebar">
+
+      <!-- Posts Column -->
+      <div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar" role="group" aria-label="Filter posts">
+          <span class="filter-label">Filter by:</span>
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="tutorial">Tutorial</button>
+          <button class="filter-btn" data-filter="opinion">Opinion</button>
+          <button class="filter-btn" data-filter="news">News</button>
+          <button class="filter-btn" data-filter="guide">Guide</button>
+        </div>
+
+        <!-- Posts Grid -->
+        <div class="posts-grid" id="posts-container">
+
+          <article class="card post-card" data-animate data-category="tutorial">
+            <div class="post-thumbnail" style="height:220px;">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80" alt="WebAssembly" loading="lazy" width="600" height="220">
+              <div class="category-badge"><span class="badge badge-primary">Tutorial</span></div>
+            </div>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span>Mar 5, 2025</span><span class="dot"></span><span>12 min read</span></div>
+              <h2 class="post-card-title"><a href="post.html">Understanding WebAssembly: The Technology Rewriting Web Performance</a></h2>
+              <p class="post-card-excerpt">WebAssembly has quietly become one of the most significant shifts in web technology. Here's why you should understand it now.</p>
+              <div class="post-card-footer">
+                <div class="post-author-info">
+                  <img class="author-avatar" src="https://i.pravatar.cc/36?img=5" alt="Sarah Chen" width="36" height="36">
+                  <div><div class="author-name">Sarah Chen</div><div class="post-date">Mar 5</div></div>
+                </div>
+                <div class="post-card-stats"><span class="post-stat">❤️ 312</span><span class="post-stat">💬 47</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card post-card" data-animate data-category="opinion">
+            <div class="post-thumbnail" style="height:220px;">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80" alt="AI Development" loading="lazy" width="600" height="220">
+              <div class="category-badge"><span class="badge badge-secondary">Opinion</span></div>
+            </div>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span>Mar 8, 2025</span><span class="dot"></span><span>8 min read</span></div>
+              <h2 class="post-card-title"><a href="post.html">The Future of AI in Everyday Software Development</a></h2>
+              <p class="post-card-excerpt">AI coding tools are here and they're getting better fast. But will they replace developers, or augment them? Here's my take.</p>
+              <div class="post-card-footer">
+                <div class="post-author-info">
+                  <img class="author-avatar" src="https://i.pravatar.cc/36?img=1" alt="Alex Morgan" width="36" height="36">
+                  <div><div class="author-name">Alex Morgan</div><div class="post-date">Mar 8</div></div>
+                </div>
+                <div class="post-card-stats"><span class="post-stat">❤️ 298</span><span class="post-stat">💬 62</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card post-card" data-animate data-category="guide">
+            <div class="post-thumbnail" style="height:220px;">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80" alt="Open Source" loading="lazy" width="600" height="220">
+              <div class="category-badge"><span class="badge badge-accent">Guide</span></div>
+            </div>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span>Feb 24, 2025</span><span class="dot"></span><span>9 min read</span></div>
+              <h2 class="post-card-title"><a href="post.html">Why Open Source Won the Software World (And What Comes Next)</a></h2>
+              <p class="post-card-excerpt">Open source used to be radical. Now it's the foundation of everything. How did we get here, and where are we headed?</p>
+              <div class="post-card-footer">
+                <div class="post-author-info">
+                  <img class="author-avatar" src="https://i.pravatar.cc/36?img=3" alt="Alex Morgan" width="36" height="36">
+                  <div><div class="author-name">Alex Morgan</div><div class="post-date">Feb 24</div></div>
+                </div>
+                <div class="post-card-stats"><span class="post-stat">❤️ 278</span><span class="post-stat">💬 39</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card post-card" data-animate data-category="news">
+            <div class="post-thumbnail" style="height:220px;">
+              <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&q=80" alt="Coding" loading="lazy" width="600" height="220">
+              <div class="category-badge"><span class="badge badge-success">News</span></div>
+            </div>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span>Feb 18, 2025</span><span class="dot"></span><span>4 min read</span></div>
+              <h2 class="post-card-title"><a href="post.html">GitHub Copilot Adds New Agent Mode: What Developers Need to Know</a></h2>
+              <p class="post-card-excerpt">GitHub's latest Copilot update brings multi-step agentic coding. We break down what's new and what it means for your workflow.</p>
+              <div class="post-card-footer">
+                <div class="post-author-info">
+                  <img class="author-avatar" src="https://i.pravatar.cc/36?img=9" alt="Jamie Lee" width="36" height="36">
+                  <div><div class="author-name">Jamie Lee</div><div class="post-date">Feb 18</div></div>
+                </div>
+                <div class="post-card-stats"><span class="post-stat">❤️ 201</span><span class="post-stat">💬 28</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card post-card" data-animate data-category="tutorial">
+            <div class="post-thumbnail" style="height:220px;">
+              <img src="https://images.unsplash.com/photo-1587620962725-abab19836100?w=600&q=80" alt="TypeScript" loading="lazy" width="600" height="220">
+              <div class="category-badge"><span class="badge badge-primary">Tutorial</span></div>
+            </div>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span>Feb 12, 2025</span><span class="dot"></span><span>10 min read</span></div>
+              <h2 class="post-card-title"><a href="post.html">Advanced TypeScript Patterns Every Senior Engineer Should Know</a></h2>
+              <p class="post-card-excerpt">From conditional types to mapped types and template literals — the TypeScript patterns that actually make large codebases maintainable.</p>
+              <div class="post-card-footer">
+                <div class="post-author-info">
+                  <img class="author-avatar" src="https://i.pravatar.cc/36?img=5" alt="Sarah Chen" width="36" height="36">
+                  <div><div class="author-name">Sarah Chen</div><div class="post-date">Feb 12</div></div>
+                </div>
+                <div class="post-card-stats"><span class="post-stat">❤️ 445</span><span class="post-stat">💬 53</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card post-card" data-animate data-category="guide">
+            <div class="post-thumbnail" style="height:220px;">
+              <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=600&q=80" alt="Docker" loading="lazy" width="600" height="220">
+              <div class="category-badge"><span class="badge badge-accent">Guide</span></div>
+            </div>
+            <div class="post-card-body">
+              <div class="post-card-meta"><span>Feb 8, 2025</span><span class="dot"></span><span>11 min read</span></div>
+              <h2 class="post-card-title"><a href="post.html">Docker Best Practices for Production: A Practical Guide</a></h2>
+              <p class="post-card-excerpt">Multi-stage builds, minimal base images, security scanning, and more — the Docker patterns that separate dev containers from production-ready deployments.</p>
+              <div class="post-card-footer">
+                <div class="post-author-info">
+                  <img class="author-avatar" src="https://i.pravatar.cc/36?img=12" alt="Ryan Park" width="36" height="36">
+                  <div><div class="author-name">Ryan Park</div><div class="post-date">Feb 8</div></div>
+                </div>
+                <div class="post-card-stats"><span class="post-stat">❤️ 367</span><span class="post-stat">💬 41</span></div>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /posts-grid -->
+
+        <!-- Pagination -->
+        <nav class="pagination" aria-label="Post navigation">
+          <button class="page-btn page-prev disabled" aria-disabled="true">← Prev</button>
+          <button class="page-btn active" aria-current="page">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <span class="page-btn" style="border:none;background:none;">…</span>
+          <button class="page-btn">8</button>
+          <button class="page-btn page-next">Next →</button>
+        </nav>
+
+      </div><!-- /posts column -->
+
+      <!-- Sidebar -->
+      <aside class="sidebar" aria-label="Sidebar">
+        <div class="sidebar-widget newsletter-widget">
+          <div class="widget-header"><h2 class="widget-title">Newsletter</h2></div>
+          <div class="widget-body">
+            <p class="newsletter-desc">Get the best tech articles delivered weekly.</p>
+            <form class="newsletter-form" novalidate>
+              <input type="email" class="newsletter-input" placeholder="your@email.com" aria-label="Email" required>
+              <button type="submit" class="newsletter-btn">Subscribe Free</button>
+            </form>
+          </div>
+        </div>
+        <div class="sidebar-widget">
+          <div class="widget-header"><h2 class="widget-title">All Categories</h2></div>
+          <div class="widget-body" style="padding:0.5rem 1.5rem 1rem;">
+            <div class="categories-list">
+              <a href="category.html?cat=technology" class="category-item" style="color:var(--color-primary);">💻 Technology <span class="category-item-count">48</span></a>
+              <a href="category.html?cat=design"     class="category-item">🎨 Design     <span class="category-item-count">34</span></a>
+              <a href="category.html?cat=business"   class="category-item">📈 Business   <span class="category-item-count">29</span></a>
+              <a href="category.html?cat=lifestyle"  class="category-item">🌿 Lifestyle  <span class="category-item-count">42</span></a>
+              <a href="category.html?cat=travel"     class="category-item">✈️ Travel     <span class="category-item-count">27</span></a>
+              <a href="category.html?cat=food"       class="category-item">🍳 Food       <span class="category-item-count">31</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="sidebar-widget">
+          <div class="widget-header"><h2 class="widget-title">Tags</h2></div>
+          <div class="widget-body">
+            <div class="tags-cloud">
+              <a href="#" class="tag">JavaScript</a>
+              <a href="#" class="tag">TypeScript</a>
+              <a href="#" class="tag">Rust</a>
+              <a href="#" class="tag">AI</a>
+              <a href="#" class="tag">Docker</a>
+              <a href="#" class="tag">WebAssembly</a>
+              <a href="#" class="tag">Open Source</a>
+              <a href="#" class="tag">React</a>
+              <a href="#" class="tag">Node.js</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="logo-icon" aria-hidden="true">✍</div>BlogForge</div>
+        <p class="footer-tagline">A modern blog about technology, design, and ideas worth sharing.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="footer-social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="footer-social-link" aria-label="RSS">📡</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Explore</h3>
+        <div class="footer-links">
+          <a href="index.html"    class="footer-link">Home</a>
+          <a href="category.html" class="footer-link">All Articles</a>
+          <a href="about.html"    class="footer-link">About</a>
+          <a href="contact.html"  class="footer-link">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Categories</h3>
+        <div class="footer-links">
+          <a href="category.html?cat=technology" class="footer-link">Technology</a>
+          <a href="category.html?cat=design"     class="footer-link">Design</a>
+          <a href="category.html?cat=business"   class="footer-link">Business</a>
+          <a href="category.html?cat=lifestyle"  class="footer-link">Lifestyle</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Stay Updated</h3>
+        <p class="footer-newsletter-desc">Get the latest posts in your inbox.</p>
+        <form class="footer-newsletter-form newsletter-form" novalidate>
+          <input type="email" class="footer-newsletter-input" placeholder="Email address" aria-label="Email" required>
+          <button type="submit" class="footer-newsletter-btn">Go</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="color:rgba(255,255,255,0.45)">© 2025 BlogForge. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy</a>
+        <a href="#" class="footer-bottom-link">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
