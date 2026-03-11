@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet Alex Morgan, the writer and technologist behind BlogForge.">
+  <title>About — BlogForge</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✍️</text></svg>">
+</head>
+<body>
+
+<div class="reading-progress" id="reading-progress" style="display:none"></div>
+
+<!-- ── HEADER ─────────────────────────────────────────────── -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="site-logo" aria-label="BlogForge Home">
+      <div class="logo-icon" aria-hidden="true">✍</div>
+      BlogForge
+    </a>
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html"    class="nav-link">Home</a>
+      <div class="nav-item">
+        <a href="category.html" class="nav-link">Categories ▾</a>
+        <div class="nav-dropdown" role="menu">
+          <a href="category.html?cat=technology" role="menuitem">💻 Technology</a>
+          <a href="category.html?cat=design"     role="menuitem">🎨 Design</a>
+          <a href="category.html?cat=business"   role="menuitem">📈 Business</a>
+          <a href="category.html?cat=lifestyle"  role="menuitem">🌿 Lifestyle</a>
+          <a href="category.html?cat=travel"     role="menuitem">✈️ Travel</a>
+          <a href="category.html?cat=food"       role="menuitem">🍳 Food</a>
+        </div>
+      </div>
+      <a href="about.html"   class="nav-link active">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="search-btn" id="search-btn" aria-label="Open search">🔍</button>
+      <button class="theme-btn"  id="theme-btn"  aria-label="Toggle dark mode">
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+        <span class="icon-sun"  aria-hidden="true">☀️</span>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm" style="margin-left:0.5rem;">Subscribe</a>
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <a href="index.html"    class="nav-link">🏠 Home</a>
+  <a href="category.html" class="nav-link">🗂️ Categories</a>
+  <a href="about.html"    class="nav-link">👤 About</a>
+  <a href="contact.html"  class="nav-link">📬 Contact</a>
+</nav>
+
+<div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
+  <div class="search-box">
+    <div class="search-box-inner">
+      <span>🔍</span>
+      <input type="search" id="search-input" placeholder="Search articles…" autocomplete="off" aria-label="Search">
+      <button id="search-close" aria-label="Close search">✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── ABOUT HERO ──────────────────────────────────────────── -->
+<section class="about-hero" aria-label="About hero">
+  <div class="container">
+    <img class="about-hero-avatar" src="https://i.pravatar.cc/140?img=1" alt="Alex Morgan" width="140" height="140">
+    <h1 class="about-hero-name">Alex Morgan</h1>
+    <p class="about-hero-tagline">"Curious by nature. Writer by choice. Engineer by training."</p>
+    <div class="about-social">
+      <a href="#" class="social-link social-link-twitter"   aria-label="Twitter">🐦</a>
+      <a href="#" class="social-link social-link-linkedin"  aria-label="LinkedIn">💼</a>
+      <a href="#" class="social-link social-link-instagram" aria-label="Instagram">📸</a>
+      <a href="#" class="social-link social-link-youtube"   aria-label="YouTube">▶️</a>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Bar -->
+<div style="background:var(--color-bg-alt); border-top:1px solid var(--color-border); border-bottom:1px solid var(--color-border); padding-block:2rem;">
+  <div class="container">
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:1.5rem; text-align:center;">
+      <div>
+        <div style="font-size:var(--font-size-3xl); font-weight:800; color:var(--color-heading);">250+</div>
+        <div style="font-size:var(--font-size-sm); color:var(--color-text-muted);">Articles Published</div>
+      </div>
+      <div>
+        <div style="font-size:var(--font-size-3xl); font-weight:800; color:var(--color-heading);">18K</div>
+        <div style="font-size:var(--font-size-sm); color:var(--color-text-muted);">Monthly Readers</div>
+      </div>
+      <div>
+        <div style="font-size:var(--font-size-3xl); font-weight:800; color:var(--color-heading);">5.2K</div>
+        <div style="font-size:var(--font-size-sm); color:var(--color-text-muted);">Newsletter Subscribers</div>
+      </div>
+      <div>
+        <div style="font-size:var(--font-size-3xl); font-weight:800; color:var(--color-heading);">7yrs</div>
+        <div style="font-size:var(--font-size-sm); color:var(--color-text-muted);">Blogging Experience</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── ABOUT CONTENT ───────────────────────────────────────── -->
+<section class="about-content">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- About Text -->
+      <div class="about-text">
+        <h2>Hey, I'm Alex 👋</h2>
+        <p>
+          I'm a software engineer, writer, and occasional speaker based in San Francisco. I've spent the last decade building software for companies ranging from scrappy startups to large tech firms — and along the way, I became obsessed with understanding not just <em>how</em> things work, but <em>why</em> they matter.
+        </p>
+        <p>
+          BlogForge is where I share what I'm learning. That means deep-dives into technology trends, honest takes on software development culture, and occasional detours into design, productivity, and the broader world of ideas.
+        </p>
+        <p>
+          I believe the best writing respects your time. You'll never find filler here — just clear, considered thinking on topics worth your attention.
+        </p>
+
+        <h2 style="margin-top:2rem;">What I Write About</h2>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:2rem;">
+          <div style="padding:1.25rem; background:var(--color-bg-alt); border:1px solid var(--color-border); border-radius:var(--radius-xl);">
+            <div style="font-size:1.75rem; margin-bottom:0.5rem;">💻</div>
+            <div style="font-weight:700; color:var(--color-heading); margin-bottom:0.25rem;">Technology</div>
+            <div style="font-size:var(--font-size-sm); color:var(--color-text-muted);">Web development, programming languages, developer tools, and software trends.</div>
+          </div>
+          <div style="padding:1.25rem; background:var(--color-bg-alt); border:1px solid var(--color-border); border-radius:var(--radius-xl);">
+            <div style="font-size:1.75rem; margin-bottom:0.5rem;">🎨</div>
+            <div style="font-weight:700; color:var(--color-heading); margin-bottom:0.25rem;">Design</div>
+            <div style="font-size:var(--font-size-sm); color:var(--color-text-muted);">UI/UX principles, design systems, and the craft of building beautiful software.</div>
+          </div>
+          <div style="padding:1.25rem; background:var(--color-bg-alt); border:1px solid var(--color-border); border-radius:var(--radius-xl);">
+            <div style="font-size:1.75rem; margin-bottom:0.5rem;">📈</div>
+            <div style="font-weight:700; color:var(--color-heading); margin-bottom:0.25rem;">Business</div>
+            <div style="font-size:var(--font-size-sm); color:var(--color-text-muted);">Startups, remote work, productivity systems, and building a sustainable career.</div>
+          </div>
+          <div style="padding:1.25rem; background:var(--color-bg-alt); border:1px solid var(--color-border); border-radius:var(--radius-xl);">
+            <div style="font-size:1.75rem; margin-bottom:0.5rem;">🌿</div>
+            <div style="font-weight:700; color:var(--color-heading); margin-bottom:0.25rem;">Lifestyle</div>
+            <div style="font-size:var(--font-size-sm); color:var(--color-text-muted);">Mindfulness, minimalism, health, and living intentionally in a digital world.</div>
+          </div>
+        </div>
+
+        <!-- Journey Timeline -->
+        <h2>My Journey</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2018</div>
+            <div class="timeline-title">Started BlogForge</div>
+            <div class="timeline-desc">Launched as a personal project to document my learning as a developer. First 6 months: 12 readers (all family).</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2019</div>
+            <div class="timeline-title">First Viral Post</div>
+            <div class="timeline-desc">"Why I Switched from React to Svelte" reached 50,000 readers in a week and changed everything.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2021</div>
+            <div class="timeline-title">Went Full-Time</div>
+            <div class="timeline-desc">Left my day job to focus on writing and consulting. Best and scariest decision I've made.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023</div>
+            <div class="timeline-title">Newsletter Launch</div>
+            <div class="timeline-desc">Launched the weekly newsletter, which grew to 5,000+ subscribers in its first year.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2025</div>
+            <div class="timeline-title">Today</div>
+            <div class="timeline-desc">18K monthly readers, 250+ articles, and still learning something new every day.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills Sidebar -->
+      <div>
+        <div style="background:var(--color-bg-alt); border:1px solid var(--color-border); border-radius:var(--radius-2xl); padding:2rem; margin-bottom:2rem;">
+          <h3 style="font-size:var(--font-size-xl); font-weight:800; margin-bottom:1.5rem; color:var(--color-heading);">Technical Skills</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-header"><span>JavaScript / TypeScript</span><span>95%</span></div>
+              <div class="skill-bar"><div class="skill-progress" data-width="95%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>React / Next.js</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>Node.js / APIs</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>Rust</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-progress" data-width="70%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>UI/UX Design</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header"><span>Technical Writing</span><span>98%</span></div>
+              <div class="skill-bar"><div class="skill-progress" data-width="98%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:var(--color-bg-alt); border:1px solid var(--color-border); border-radius:var(--radius-2xl); padding:2rem; margin-bottom:2rem;">
+          <h3 style="font-size:var(--font-size-xl); font-weight:800; margin-bottom:1.25rem; color:var(--color-heading);">Uses</h3>
+          <div style="display:flex; flex-direction:column; gap:0.75rem;">
+            <div style="display:flex; justify-content:space-between; font-size:var(--font-size-sm);">
+              <span style="color:var(--color-text-muted);">💻 Primary Machine</span>
+              <span style="font-weight:600; color:var(--color-heading);">MacBook Pro M3</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:var(--font-size-sm);">
+              <span style="color:var(--color-text-muted);">✏️ Writing App</span>
+              <span style="font-weight:600; color:var(--color-heading);">Obsidian + VS Code</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:var(--font-size-sm);">
+              <span style="color:var(--color-text-muted);">🎨 Design Tool</span>
+              <span style="font-weight:600; color:var(--color-heading);">Figma</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:var(--font-size-sm);">
+              <span style="color:var(--color-text-muted);">☕ Coffee Order</span>
+              <span style="font-weight:600; color:var(--color-heading);">Oat flat white</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:linear-gradient(135deg,var(--color-primary),#7c3aed); border-radius:var(--radius-2xl); padding:2rem; color:#fff; text-align:center;">
+          <div style="font-size:2rem; margin-bottom:0.75rem;">📬</div>
+          <h3 style="font-size:var(--font-size-xl); font-weight:800; margin-bottom:0.5rem;">Work With Me</h3>
+          <p style="font-size:var(--font-size-sm); opacity:0.85; margin-bottom:1.25rem;">Open to sponsored content, consulting, and speaking engagements.</p>
+          <a href="contact.html" class="btn" style="background:#fff; color:var(--color-primary); font-weight:700; border-radius:var(--radius-md); padding:0.75rem 1.5rem;">Get in Touch</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Recent Posts Section -->
+<section style="padding-block:4rem; background:var(--color-bg-alt); border-top:1px solid var(--color-border);">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Recent Posts</h2>
+      <a href="category.html" class="btn btn-ghost btn-sm">View all →</a>
+    </div>
+    <div class="posts-grid" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr));">
+      <article class="card post-card">
+        <div class="post-thumbnail" style="height:200px;">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80" alt="AI" loading="lazy" width="600" height="200">
+          <div class="category-badge"><span class="badge badge-primary">Technology</span></div>
+        </div>
+        <div class="post-card-body">
+          <div class="post-card-meta"><span>Mar 8, 2025</span><span class="dot"></span><span>8 min</span></div>
+          <h3 class="post-card-title"><a href="post.html">The Future of AI in Everyday Software Development</a></h3>
+        </div>
+      </article>
+      <article class="card post-card">
+        <div class="post-thumbnail" style="height:200px;">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80" alt="Open Source" loading="lazy" width="600" height="200">
+          <div class="category-badge"><span class="badge badge-accent">Technology</span></div>
+        </div>
+        <div class="post-card-body">
+          <div class="post-card-meta"><span>Feb 24, 2025</span><span class="dot"></span><span>9 min</span></div>
+          <h3 class="post-card-title"><a href="post.html">Why Open Source Won the Software World</a></h3>
+        </div>
+      </article>
+      <article class="card post-card">
+        <div class="post-thumbnail" style="height:200px;">
+          <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80" alt="Remote Work" loading="lazy" width="600" height="200">
+          <div class="category-badge"><span class="badge badge-success">Business</span></div>
+        </div>
+        <div class="post-card-body">
+          <div class="post-card-meta"><span>Mar 1, 2025</span><span class="dot"></span><span>5 min</span></div>
+          <h3 class="post-card-title"><a href="post.html">10 Productivity Systems for Remote Teams</a></h3>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="logo-icon" aria-hidden="true">✍</div>BlogForge</div>
+        <p class="footer-tagline">A modern blog about technology, design, and ideas worth sharing.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="footer-social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="footer-social-link" aria-label="RSS">📡</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Explore</h3>
+        <div class="footer-links">
+          <a href="index.html"    class="footer-link">Home</a>
+          <a href="category.html" class="footer-link">All Articles</a>
+          <a href="about.html"    class="footer-link">About</a>
+          <a href="contact.html"  class="footer-link">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Categories</h3>
+        <div class="footer-links">
+          <a href="category.html?cat=technology" class="footer-link">Technology</a>
+          <a href="category.html?cat=design"     class="footer-link">Design</a>
+          <a href="category.html?cat=business"   class="footer-link">Business</a>
+          <a href="category.html?cat=lifestyle"  class="footer-link">Lifestyle</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Stay Updated</h3>
+        <p class="footer-newsletter-desc">Get the latest posts in your inbox.</p>
+        <form class="footer-newsletter-form newsletter-form" novalidate>
+          <input type="email" class="footer-newsletter-input" placeholder="Email address" aria-label="Email" required>
+          <button type="submit" class="footer-newsletter-btn">Go</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="color:rgba(255,255,255,0.45)">© 2025 BlogForge. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy</a>
+        <a href="#" class="footer-bottom-link">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BlogForge — A modern blog about technology, design, and creative thinking.">
+  <meta property="og:title" content="BlogForge — Modern Blogging Template">
+  <meta property="og:description" content="Discover insightful articles on tech, design, and creativity.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>BlogForge — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✍️</text></svg>">
+</head>
+<body>
+
+<!-- Reading Progress (shown only on post pages, hidden here) -->
+<div class="reading-progress" id="reading-progress" style="display:none"></div>
+
+<!-- ── HEADER ─────────────────────────────────────────────── -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="site-logo" aria-label="BlogForge Home">
+      <div class="logo-icon" aria-hidden="true">✍</div>
+      BlogForge
+    </a>
+
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <div class="nav-item">
+        <a href="category.html" class="nav-link">Categories ▾</a>
+        <div class="nav-dropdown" role="menu">
+          <a href="category.html?cat=technology" role="menuitem">💻 Technology</a>
+          <a href="category.html?cat=design"     role="menuitem">🎨 Design</a>
+          <a href="category.html?cat=business"   role="menuitem">📈 Business</a>
+          <a href="category.html?cat=lifestyle"  role="menuitem">🌿 Lifestyle</a>
+          <a href="category.html?cat=travel"     role="menuitem">✈️ Travel</a>
+          <a href="category.html?cat=food"       role="menuitem">🍳 Food</a>
+        </div>
+      </div>
+      <a href="about.html"   class="nav-link">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="search-btn" id="search-btn" aria-label="Open search" title="Search (Ctrl+K)">
+        🔍
+      </button>
+      <button class="theme-btn" id="theme-btn" aria-label="Toggle dark mode">
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+        <span class="icon-sun"  aria-hidden="true">☀️</span>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm" style="margin-left:0.5rem;">Subscribe</a>
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+        ☰
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <a href="index.html"    class="nav-link">🏠 Home</a>
+  <a href="category.html" class="nav-link">🗂️ Categories</a>
+  <a href="about.html"    class="nav-link">👤 About</a>
+  <a href="contact.html"  class="nav-link">📬 Contact</a>
+</nav>
+
+<!-- Search Overlay -->
+<div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
+  <div class="search-box">
+    <div class="search-box-inner">
+      <span aria-hidden="true">🔍</span>
+      <input type="search" id="search-input" placeholder="Search articles, topics, authors…" autocomplete="off" aria-label="Search">
+      <button id="search-close" aria-label="Close search">✕</button>
+    </div>
+    <div class="search-hints">
+      <span class="search-hint-label">Popular:</span>
+      <a href="category.html?cat=technology" class="tag">JavaScript</a>
+      <a href="category.html?cat=design"     class="tag">UI Design</a>
+      <a href="category.html?cat=business"   class="tag">Productivity</a>
+      <a href="category.html?cat=lifestyle"  class="tag">Minimalism</a>
+    </div>
+  </div>
+</div>
+
+<!-- ── HERO ───────────────────────────────────────────────── -->
+<section class="hero" aria-label="Hero">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span>🔥</span> Trending this week
+      </div>
+      <h1 class="hero-title">
+        Ideas Worth<br><span>Reading &amp; Sharing</span>
+      </h1>
+      <p class="hero-description">
+        Deep-dives into technology, design, culture, and the ideas shaping our world. Written by thinkers who care about the craft.
+      </p>
+      <div class="hero-actions">
+        <a href="category.html" class="btn btn-primary btn-lg">Explore Posts</a>
+        <a href="about.html"    class="btn btn-outline btn-lg">About the Blog</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <span class="hero-stat-number">250+</span>
+          <span class="hero-stat-label">Articles</span>
+        </div>
+        <div>
+          <span class="hero-stat-number">18K</span>
+          <span class="hero-stat-label">Readers</span>
+        </div>
+        <div>
+          <span class="hero-stat-number">6</span>
+          <span class="hero-stat-label">Categories</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-featured-post">
+      <div class="hero-post-card">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80" alt="Featured article hero image" width="800" height="420">
+        <div class="hero-post-overlay">
+          <span class="hero-post-category">Technology</span>
+          <h2 class="hero-post-title">
+            <a href="post.html" style="color:inherit;">The Future of AI in Everyday Software Development</a>
+          </h2>
+          <div class="hero-post-meta">
+            <div class="hero-post-author">
+              <img class="author-avatar-sm" src="https://i.pravatar.cc/28?img=1" alt="Alex Morgan">
+              Alex Morgan
+            </div>
+            <span>·</span>
+            <span>March 8, 2025</span>
+            <span>·</span>
+            <span>8 min read</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CATEGORIES STRIP ───────────────────────────────────── -->
+<section style="padding-block:3rem; background:var(--color-bg-alt); border-top:1px solid var(--color-border); border-bottom:1px solid var(--color-border);">
+  <div class="container">
+    <div class="section-header" style="margin-bottom:1.5rem; border:none; padding:0;">
+      <h2 class="section-title" style="font-size:var(--font-size-xl);">Browse by Category</h2>
+      <a href="category.html" class="btn btn-ghost btn-sm">View all →</a>
+    </div>
+    <div class="categories-grid">
+      <a href="category.html?cat=technology" class="category-card">
+        <span class="category-icon">💻</span>
+        <span class="category-name">Technology</span>
+        <span class="category-count">48 posts</span>
+      </a>
+      <a href="category.html?cat=design" class="category-card">
+        <span class="category-icon">🎨</span>
+        <span class="category-name">Design</span>
+        <span class="category-count">34 posts</span>
+      </a>
+      <a href="category.html?cat=business" class="category-card">
+        <span class="category-icon">📈</span>
+        <span class="category-name">Business</span>
+        <span class="category-count">29 posts</span>
+      </a>
+      <a href="category.html?cat=lifestyle" class="category-card">
+        <span class="category-icon">🌿</span>
+        <span class="category-name">Lifestyle</span>
+        <span class="category-count">42 posts</span>
+      </a>
+      <a href="category.html?cat=travel" class="category-card">
+        <span class="category-icon">✈️</span>
+        <span class="category-name">Travel</span>
+        <span class="category-count">27 posts</span>
+      </a>
+      <a href="category.html?cat=food" class="category-card">
+        <span class="category-icon">🍳</span>
+        <span class="category-name">Food</span>
+        <span class="category-count">31 posts</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── MAIN CONTENT + SIDEBAR ─────────────────────────────── -->
+<main class="main-layout" id="main-content">
+  <div class="container">
+    <div class="layout-with-sidebar">
+
+      <!-- Content Column -->
+      <div>
+
+        <!-- Featured Post -->
+        <section aria-labelledby="featured-heading" style="margin-bottom:3rem;">
+          <div class="section-header">
+            <h2 class="section-title" id="featured-heading">Featured</h2>
+          </div>
+          <article class="card featured-post-card" data-animate>
+            <div class="post-thumbnail">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80" alt="Understanding WebAssembly" loading="lazy" width="800" height="280">
+              <div class="category-badge">
+                <span class="badge badge-primary">Technology</span>
+              </div>
+            </div>
+            <div class="post-card-body">
+              <div class="post-card-meta">
+                <span>March 5, 2025</span>
+                <span class="dot"></span>
+                <span>12 min read</span>
+                <span class="dot"></span>
+                <span>🔥 Trending</span>
+              </div>
+              <h3 class="post-card-title">
+                <a href="post.html">Understanding WebAssembly: The Technology Rewriting How We Think About Web Performance</a>
+              </h3>
+              <p class="post-card-excerpt">
+                WebAssembly has quietly become one of the most significant shifts in web technology. From game engines to video editors running in the browser, here's why every developer should understand it now.
+              </p>
+              <div class="post-card-footer">
+                <div class="post-author-info">
+                  <img class="author-avatar" src="https://i.pravatar.cc/36?img=5" alt="Sarah Chen" width="36" height="36">
+                  <div>
+                    <div class="author-name">Sarah Chen</div>
+                    <div class="post-date">Staff Writer</div>
+                  </div>
+                </div>
+                <div class="post-card-stats">
+                  <span class="post-stat">👁 4.2K</span>
+                  <span class="post-stat">❤️ 312</span>
+                  <span class="post-stat">💬 47</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Latest Posts -->
+        <section aria-labelledby="latest-heading">
+          <div class="section-header">
+            <h2 class="section-title" id="latest-heading">Latest Posts</h2>
+            <a href="category.html" class="btn btn-ghost btn-sm">View all →</a>
+          </div>
+          <div class="posts-grid">
+
+            <!-- Post 1 -->
+            <article class="card post-card" data-animate data-category="design">
+              <div class="post-thumbnail" style="height:220px">
+                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80" alt="Design Systems" loading="lazy" width="600" height="220">
+                <div class="category-badge"><span class="badge badge-secondary">Design</span></div>
+              </div>
+              <div class="post-card-body">
+                <div class="post-card-meta">
+                  <span>Mar 3, 2025</span><span class="dot"></span><span>6 min read</span>
+                </div>
+                <h3 class="post-card-title">
+                  <a href="post.html">Building a Design System from Scratch: Lessons Learned</a>
+                </h3>
+                <p class="post-card-excerpt">
+                  Design systems aren't just style guides — they're living products. Here's what we learned after shipping ours.
+                </p>
+                <div class="post-card-footer">
+                  <div class="post-author-info">
+                    <img class="author-avatar" src="https://i.pravatar.cc/36?img=9" alt="Jamie Lee" width="36" height="36">
+                    <div>
+                      <div class="author-name">Jamie Lee</div>
+                      <div class="post-date">Mar 3, 2025</div>
+                    </div>
+                  </div>
+                  <div class="post-card-stats"><span class="post-stat">❤️ 189</span><span class="post-stat">💬 24</span></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 2 -->
+            <article class="card post-card" data-animate data-category="business">
+              <div class="post-thumbnail" style="height:220px">
+                <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80" alt="Remote Work Productivity" loading="lazy" width="600" height="220">
+                <div class="category-badge"><span class="badge badge-accent">Business</span></div>
+              </div>
+              <div class="post-card-body">
+                <div class="post-card-meta">
+                  <span>Mar 1, 2025</span><span class="dot"></span><span>5 min read</span>
+                </div>
+                <h3 class="post-card-title">
+                  <a href="post.html">10 Productivity Systems That Actually Work for Remote Teams</a>
+                </h3>
+                <p class="post-card-excerpt">
+                  After interviewing 50+ remote-first companies, these are the frameworks and rituals that separate high-performing teams.
+                </p>
+                <div class="post-card-footer">
+                  <div class="post-author-info">
+                    <img class="author-avatar" src="https://i.pravatar.cc/36?img=12" alt="Ryan Park" width="36" height="36">
+                    <div>
+                      <div class="author-name">Ryan Park</div>
+                      <div class="post-date">Mar 1, 2025</div>
+                    </div>
+                  </div>
+                  <div class="post-card-stats"><span class="post-stat">❤️ 243</span><span class="post-stat">💬 31</span></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 3 -->
+            <article class="card post-card" data-animate data-category="lifestyle">
+              <div class="post-thumbnail" style="height:220px">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80" alt="Digital Minimalism" loading="lazy" width="600" height="220">
+                <div class="category-badge"><span class="badge badge-success">Lifestyle</span></div>
+              </div>
+              <div class="post-card-body">
+                <div class="post-card-meta">
+                  <span>Feb 27, 2025</span><span class="dot"></span><span>7 min read</span>
+                </div>
+                <h3 class="post-card-title">
+                  <a href="post.html">Digital Minimalism: Reclaiming Your Attention in the Age of Infinite Scroll</a>
+                </h3>
+                <p class="post-card-excerpt">
+                  The average person checks their phone 96 times a day. There's a better way — and it doesn't require a digital detox.
+                </p>
+                <div class="post-card-footer">
+                  <div class="post-author-info">
+                    <img class="author-avatar" src="https://i.pravatar.cc/36?img=20" alt="Mia Torres" width="36" height="36">
+                    <div>
+                      <div class="author-name">Mia Torres</div>
+                      <div class="post-date">Feb 27, 2025</div>
+                    </div>
+                  </div>
+                  <div class="post-card-stats"><span class="post-stat">❤️ 411</span><span class="post-stat">💬 58</span></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 4 -->
+            <article class="card post-card" data-animate data-category="technology">
+              <div class="post-thumbnail" style="height:220px">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80" alt="Open Source" loading="lazy" width="600" height="220">
+                <div class="category-badge"><span class="badge badge-primary">Technology</span></div>
+              </div>
+              <div class="post-card-body">
+                <div class="post-card-meta">
+                  <span>Feb 24, 2025</span><span class="dot"></span><span>9 min read</span>
+                </div>
+                <h3 class="post-card-title">
+                  <a href="post.html">Why Open Source Won the Software World (And What Comes Next)</a>
+                </h3>
+                <p class="post-card-excerpt">
+                  Open source used to be radical. Now it's the foundation of everything. How did we get here, and where are we headed?
+                </p>
+                <div class="post-card-footer">
+                  <div class="post-author-info">
+                    <img class="author-avatar" src="https://i.pravatar.cc/36?img=3" alt="Alex Morgan" width="36" height="36">
+                    <div>
+                      <div class="author-name">Alex Morgan</div>
+                      <div class="post-date">Feb 24, 2025</div>
+                    </div>
+                  </div>
+                  <div class="post-card-stats"><span class="post-stat">❤️ 278</span><span class="post-stat">💬 39</span></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 5 -->
+            <article class="card post-card" data-animate data-category="travel">
+              <div class="post-thumbnail" style="height:220px">
+                <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=600&q=80" alt="Slow Travel" loading="lazy" width="600" height="220">
+                <div class="category-badge"><span class="badge badge-accent">Travel</span></div>
+              </div>
+              <div class="post-card-body">
+                <div class="post-card-meta">
+                  <span>Feb 20, 2025</span><span class="dot"></span><span>5 min read</span>
+                </div>
+                <h3 class="post-card-title">
+                  <a href="post.html">Slow Travel: Why Spending More Time in Fewer Places Changes Everything</a>
+                </h3>
+                <p class="post-card-excerpt">
+                  Eight countries in two weeks. Been there. But one month in one city? That's when travel becomes transformation.
+                </p>
+                <div class="post-card-footer">
+                  <div class="post-author-info">
+                    <img class="author-avatar" src="https://i.pravatar.cc/36?img=25" alt="Carlos Ruiz" width="36" height="36">
+                    <div>
+                      <div class="author-name">Carlos Ruiz</div>
+                      <div class="post-date">Feb 20, 2025</div>
+                    </div>
+                  </div>
+                  <div class="post-card-stats"><span class="post-stat">❤️ 195</span><span class="post-stat">💬 22</span></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 6 -->
+            <article class="card post-card" data-animate data-category="food">
+              <div class="post-thumbnail" style="height:220px">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80" alt="Meal Planning" loading="lazy" width="600" height="220">
+                <div class="category-badge"><span class="badge badge-success">Food</span></div>
+              </div>
+              <div class="post-card-body">
+                <div class="post-card-meta">
+                  <span>Feb 18, 2025</span><span class="dot"></span><span>4 min read</span>
+                </div>
+                <h3 class="post-card-title">
+                  <a href="post.html">The Lazy Person's Guide to Weekly Meal Planning That Actually Works</a>
+                </h3>
+                <p class="post-card-excerpt">
+                  Forget complicated prep. This simple system saves hours every week and stops the "what's for dinner?" decision fatigue.
+                </p>
+                <div class="post-card-footer">
+                  <div class="post-author-info">
+                    <img class="author-avatar" src="https://i.pravatar.cc/36?img=47" alt="Priya Sharma" width="36" height="36">
+                    <div>
+                      <div class="author-name">Priya Sharma</div>
+                      <div class="post-date">Feb 18, 2025</div>
+                    </div>
+                  </div>
+                  <div class="post-card-stats"><span class="post-stat">❤️ 334</span><span class="post-stat">💬 67</span></div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Pagination -->
+          <nav class="pagination" aria-label="Post navigation">
+            <button class="page-btn page-prev disabled" aria-disabled="true">← Prev</button>
+            <button class="page-btn active" aria-current="page">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <span class="page-btn" style="border:none;background:none;">…</span>
+            <button class="page-btn">12</button>
+            <button class="page-btn page-next">Next →</button>
+          </nav>
+        </section>
+
+      </div><!-- /content column -->
+
+      <!-- ── SIDEBAR ──────────────────────────────────────── -->
+      <aside class="sidebar" aria-label="Sidebar">
+
+        <!-- About Widget -->
+        <div class="sidebar-widget">
+          <div class="widget-header"><h2 class="widget-title">About the Author</h2></div>
+          <div class="widget-body" style="text-align:center">
+            <img class="about-widget-avatar" src="https://i.pravatar.cc/72?img=1" alt="Alex Morgan">
+            <div class="about-widget-name">Alex Morgan</div>
+            <p class="about-widget-bio">
+              Passionate writer exploring the intersection of technology, design, and human experience. Based in San Francisco.
+            </p>
+            <div class="social-links" style="justify-content:center">
+              <a href="#" class="social-link social-link-twitter"   aria-label="Twitter">🐦</a>
+              <a href="#" class="social-link social-link-facebook"  aria-label="Facebook">📘</a>
+              <a href="#" class="social-link social-link-instagram" aria-label="Instagram">📸</a>
+              <a href="#" class="social-link social-link-youtube"   aria-label="YouTube">▶️</a>
+              <a href="#" class="social-link social-link-linkedin"  aria-label="LinkedIn">💼</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Newsletter Widget -->
+        <div class="sidebar-widget newsletter-widget">
+          <div class="widget-header"><h2 class="widget-title">Newsletter</h2></div>
+          <div class="widget-body">
+            <p class="newsletter-desc">Get the best articles delivered to your inbox. No spam, ever.</p>
+            <form class="newsletter-form" novalidate>
+              <input type="email" class="newsletter-input" placeholder="your@email.com" aria-label="Email address" required>
+              <button type="submit" class="newsletter-btn">Subscribe — It's Free</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Popular Posts Widget -->
+        <div class="sidebar-widget">
+          <div class="widget-header"><h2 class="widget-title">Popular Posts</h2></div>
+          <div class="widget-body">
+            <div class="popular-posts-list">
+              <div class="popular-post-item">
+                <img class="popular-post-thumb" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=144&q=70" alt="AI Development" loading="lazy" width="72" height="64">
+                <div>
+                  <a href="post.html" class="popular-post-title">The Future of AI in Everyday Software Development</a>
+                  <div class="popular-post-meta">👁 8.4K views · Mar 8</div>
+                </div>
+              </div>
+              <div class="popular-post-item">
+                <img class="popular-post-thumb" src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=144&q=70" alt="Design Systems" loading="lazy" width="72" height="64">
+                <div>
+                  <a href="post.html" class="popular-post-title">Building a Design System from Scratch: Lessons Learned</a>
+                  <div class="popular-post-meta">👁 6.1K views · Mar 3</div>
+                </div>
+              </div>
+              <div class="popular-post-item">
+                <img class="popular-post-thumb" src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=144&q=70" alt="Digital Minimalism" loading="lazy" width="72" height="64">
+                <div>
+                  <a href="post.html" class="popular-post-title">Digital Minimalism: Reclaiming Your Attention</a>
+                  <div class="popular-post-meta">👁 5.7K views · Feb 27</div>
+                </div>
+              </div>
+              <div class="popular-post-item">
+                <img class="popular-post-thumb" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=144&q=70" alt="WebAssembly" loading="lazy" width="72" height="64">
+                <div>
+                  <a href="post.html" class="popular-post-title">Understanding WebAssembly and Web Performance</a>
+                  <div class="popular-post-meta">👁 4.2K views · Mar 5</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categories Widget -->
+        <div class="sidebar-widget">
+          <div class="widget-header"><h2 class="widget-title">Categories</h2></div>
+          <div class="widget-body" style="padding:0.5rem 1.5rem 1rem">
+            <div class="categories-list">
+              <a href="category.html?cat=technology" class="category-item">💻 Technology <span class="category-item-count">48</span></a>
+              <a href="category.html?cat=design"     class="category-item">🎨 Design     <span class="category-item-count">34</span></a>
+              <a href="category.html?cat=business"   class="category-item">📈 Business   <span class="category-item-count">29</span></a>
+              <a href="category.html?cat=lifestyle"  class="category-item">🌿 Lifestyle  <span class="category-item-count">42</span></a>
+              <a href="category.html?cat=travel"     class="category-item">✈️ Travel     <span class="category-item-count">27</span></a>
+              <a href="category.html?cat=food"       class="category-item">🍳 Food       <span class="category-item-count">31</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tags Widget -->
+        <div class="sidebar-widget">
+          <div class="widget-header"><h2 class="widget-title">Tags</h2></div>
+          <div class="widget-body">
+            <div class="tags-cloud">
+              <a href="#" class="tag">JavaScript</a>
+              <a href="#" class="tag">React</a>
+              <a href="#" class="tag">CSS</a>
+              <a href="#" class="tag">UX Design</a>
+              <a href="#" class="tag">AI</a>
+              <a href="#" class="tag">Productivity</a>
+              <a href="#" class="tag">Startup</a>
+              <a href="#" class="tag">Minimalism</a>
+              <a href="#" class="tag">TypeScript</a>
+              <a href="#" class="tag">Travel</a>
+              <a href="#" class="tag">Cooking</a>
+              <a href="#" class="tag">Remote Work</a>
+              <a href="#" class="tag">Open Source</a>
+            </div>
+          </div>
+        </div>
+
+      </aside><!-- /sidebar -->
+
+    </div>
+  </div>
+</main>
+
+<!-- ── TRENDING SECTION ────────────────────────────────────── -->
+<section style="background:var(--color-bg-alt); border-top:1px solid var(--color-border); padding-block:4rem;">
+  <div class="container">
+    <div class="section-header" style="margin-bottom:2rem;">
+      <h2 class="section-title">🔥 Trending Now</h2>
+      <a href="category.html" class="btn btn-ghost btn-sm">See all →</a>
+    </div>
+    <div class="trending-list">
+      <div class="trending-item">
+        <span class="trending-number">01</span>
+        <div class="trending-content">
+          <a href="post.html" class="trending-title">The Future of AI in Everyday Software Development</a>
+          <div class="trending-meta">March 8, 2025 · 8 min read · 8.4K views</div>
+        </div>
+      </div>
+      <div class="trending-item">
+        <span class="trending-number">02</span>
+        <div class="trending-content">
+          <a href="post.html" class="trending-title">Building a Design System from Scratch: Lessons Learned</a>
+          <div class="trending-meta">March 3, 2025 · 6 min read · 6.1K views</div>
+        </div>
+      </div>
+      <div class="trending-item">
+        <span class="trending-number">03</span>
+        <div class="trending-content">
+          <a href="post.html" class="trending-title">Digital Minimalism: Reclaiming Your Attention in the Age of Infinite Scroll</a>
+          <div class="trending-meta">Feb 27, 2025 · 7 min read · 5.7K views</div>
+        </div>
+      </div>
+      <div class="trending-item">
+        <span class="trending-number">04</span>
+        <div class="trending-content">
+          <a href="post.html" class="trending-title">Why Open Source Won the Software World (And What Comes Next)</a>
+          <div class="trending-meta">Feb 24, 2025 · 9 min read · 4.9K views</div>
+        </div>
+      </div>
+      <div class="trending-item">
+        <span class="trending-number">05</span>
+        <div class="trending-content">
+          <a href="post.html" class="trending-title">10 Productivity Systems That Actually Work for Remote Teams</a>
+          <div class="trending-meta">March 1, 2025 · 5 min read · 4.3K views</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ──────────────────────────────────────────────── -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon" aria-hidden="true">✍</div>
+          BlogForge
+        </div>
+        <p class="footer-tagline">
+          A modern blog about technology, design, and ideas worth sharing. Written with care for curious minds.
+        </p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="footer-social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="footer-social-link" aria-label="YouTube">▶️</a>
+          <a href="#" class="footer-social-link" aria-label="RSS">📡</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Explore</h3>
+        <div class="footer-links">
+          <a href="index.html"        class="footer-link">Home</a>
+          <a href="category.html"     class="footer-link">All Articles</a>
+          <a href="category.html?cat=technology" class="footer-link">Technology</a>
+          <a href="category.html?cat=design"     class="footer-link">Design</a>
+          <a href="category.html?cat=lifestyle"  class="footer-link">Lifestyle</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Company</h3>
+        <div class="footer-links">
+          <a href="about.html"   class="footer-link">About</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+          <a href="#"            class="footer-link">Write for Us</a>
+          <a href="#"            class="footer-link">Advertise</a>
+          <a href="#"            class="footer-link">Press Kit</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Stay Updated</h3>
+        <p class="footer-newsletter-desc">Get the latest posts straight to your inbox.</p>
+        <form class="footer-newsletter-form newsletter-form" novalidate>
+          <input type="email" class="footer-newsletter-input" placeholder="Email address" aria-label="Email address" required>
+          <button type="submit" class="footer-newsletter-btn">Go</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p style="color:rgba(255,255,255,0.45)">© 2025 BlogForge. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Service</a>
+        <a href="#" class="footer-bottom-link">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

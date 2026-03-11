@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with BlogForge — for questions, collaborations, or just to say hello.">
+  <title>Contact — BlogForge</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✍️</text></svg>">
+</head>
+<body>
+
+<div class="reading-progress" id="reading-progress" style="display:none"></div>
+
+<!-- ── HEADER ─────────────────────────────────────────────── -->
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="site-logo" aria-label="BlogForge Home">
+      <div class="logo-icon" aria-hidden="true">✍</div>
+      BlogForge
+    </a>
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html"    class="nav-link">Home</a>
+      <div class="nav-item">
+        <a href="category.html" class="nav-link">Categories ▾</a>
+        <div class="nav-dropdown" role="menu">
+          <a href="category.html?cat=technology" role="menuitem">💻 Technology</a>
+          <a href="category.html?cat=design"     role="menuitem">🎨 Design</a>
+          <a href="category.html?cat=business"   role="menuitem">📈 Business</a>
+          <a href="category.html?cat=lifestyle"  role="menuitem">🌿 Lifestyle</a>
+          <a href="category.html?cat=travel"     role="menuitem">✈️ Travel</a>
+          <a href="category.html?cat=food"       role="menuitem">🍳 Food</a>
+        </div>
+      </div>
+      <a href="about.html"   class="nav-link">About</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="search-btn" id="search-btn" aria-label="Open search">🔍</button>
+      <button class="theme-btn"  id="theme-btn"  aria-label="Toggle dark mode">
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+        <span class="icon-sun"  aria-hidden="true">☀️</span>
+      </button>
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <a href="index.html"    class="nav-link">🏠 Home</a>
+  <a href="category.html" class="nav-link">🗂️ Categories</a>
+  <a href="about.html"    class="nav-link">👤 About</a>
+  <a href="contact.html"  class="nav-link">📬 Contact</a>
+</nav>
+
+<div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
+  <div class="search-box">
+    <div class="search-box-inner">
+      <span>🔍</span>
+      <input type="search" id="search-input" placeholder="Search articles…" autocomplete="off" aria-label="Search">
+      <button id="search-close" aria-label="Close search">✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── CONTACT HERO ────────────────────────────────────────── -->
+<section class="contact-hero">
+  <div class="container">
+    <div style="font-size:3rem; margin-bottom:1rem;">📬</div>
+    <h1 class="contact-hero-title">Get in Touch</h1>
+    <p class="contact-hero-desc">
+      Have a question, a story idea, a collaboration proposal, or just want to say hello? I'd love to hear from you.
+    </p>
+  </div>
+</section>
+
+<!-- ── CONTACT LAYOUT ──────────────────────────────────────── -->
+<main id="main-content">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Contact Info -->
+      <div>
+        <div class="contact-info-card">
+          <h2 class="contact-info-title">Let's Connect</h2>
+          <p class="contact-info-desc">
+            I respond to every message, usually within 1–2 business days.
+          </p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <div class="contact-method-icon">📧</div>
+              <div>
+                <div class="contact-method-label">Email</div>
+                <div class="contact-method-value">hello@blogforge.com</div>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-method-icon">🐦</div>
+              <div>
+                <div class="contact-method-label">Twitter / X</div>
+                <div class="contact-method-value">@alexmorgan</div>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-method-icon">💼</div>
+              <div>
+                <div class="contact-method-label">LinkedIn</div>
+                <div class="contact-method-value">linkedin.com/in/alexmorgan</div>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-method-icon">📍</div>
+              <div>
+                <div class="contact-method-label">Location</div>
+                <div class="contact-method-value">San Francisco, CA</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ mini -->
+        <div style="margin-top:2rem;">
+          <h3 style="font-size:var(--font-size-xl); font-weight:800; color:var(--color-heading); margin-bottom:1.25rem;">Frequently Asked</h3>
+          <div style="display:flex; flex-direction:column; gap:1rem;">
+            <details style="background:var(--color-bg-alt); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:1rem 1.25rem;">
+              <summary style="font-weight:600; cursor:pointer; color:var(--color-heading);">Do you accept guest posts?</summary>
+              <p style="margin-top:0.75rem; font-size:var(--font-size-sm); color:var(--color-text-muted);">
+                Yes! I publish high-quality guest articles on technology, design, and business. Please use the contact form with a brief pitch and a few writing samples.
+              </p>
+            </details>
+            <details style="background:var(--color-bg-alt); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:1rem 1.25rem;">
+              <summary style="font-weight:600; cursor:pointer; color:var(--color-heading);">Are you available for speaking?</summary>
+              <p style="margin-top:0.75rem; font-size:var(--font-size-sm); color:var(--color-text-muted);">
+                I'm selectively available for conferences, podcasts, and online events. Reach out with the details of your event and I'll let you know if it's a fit.
+              </p>
+            </details>
+            <details style="background:var(--color-bg-alt); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:1rem 1.25rem;">
+              <summary style="font-weight:600; cursor:pointer; color:var(--color-heading);">Do you offer sponsored content?</summary>
+              <p style="margin-top:0.75rem; font-size:var(--font-size-sm); color:var(--color-text-muted);">
+                Yes, but only for products and services I genuinely believe in. All sponsored content is clearly labelled. Contact me for a media kit.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-card">
+        <h2 style="font-size:var(--font-size-2xl); font-weight:800; color:var(--color-heading); margin-bottom:0.5rem;">Send a Message</h2>
+        <p style="font-size:var(--font-size-sm); color:var(--color-text-muted); margin-bottom:1.75rem;">Fill in the form below and I'll get back to you as soon as possible.</p>
+
+        <div id="contact-form-message" class="form-message hidden" role="alert"></div>
+
+        <form id="contact-form" class="comment-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Name <span class="required">*</span></label>
+              <input class="form-input" type="text" id="contact-name" name="name" placeholder="Your full name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Email <span class="required">*</span></label>
+              <input class="form-input" type="email" id="contact-email" name="email" placeholder="your@email.com" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contact-subject">Subject <span class="required">*</span></label>
+            <select class="form-select" id="contact-subject" name="subject" required>
+              <option value="" disabled selected>Select a topic…</option>
+              <option value="general">General Question</option>
+              <option value="guest-post">Guest Post Pitch</option>
+              <option value="sponsorship">Sponsorship / Advertising</option>
+              <option value="speaking">Speaking Enquiry</option>
+              <option value="feedback">Feedback / Bug Report</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contact-message">Message <span class="required">*</span></label>
+            <textarea class="form-textarea" id="contact-message" name="message" placeholder="Tell me what's on your mind…" rows="7" required></textarea>
+          </div>
+
+          <div class="form-group" style="flex-direction:row; align-items:flex-start; gap:0.625rem;">
+            <input type="checkbox" id="contact-consent" name="consent" required style="width:16px;height:16px;margin-top:2px;accent-color:var(--color-primary);">
+            <label for="contact-consent" style="font-size:var(--font-size-sm); color:var(--color-text-muted); cursor:pointer; line-height:var(--line-height-relaxed);">
+              I agree to the <a href="#">Privacy Policy</a> and consent to being contacted about my enquiry.
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" id="contact-submit" style="width:100%;">
+            Send Message ✉️
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<!-- Newsletter CTA -->
+<section style="padding-block:5rem; background:linear-gradient(135deg,var(--color-primary) 0%,#7c3aed 100%); margin-top:4rem; text-align:center; color:#fff;">
+  <div class="container">
+    <h2 style="font-size:var(--font-size-3xl); font-weight:800; margin-bottom:1rem;">📮 Never Miss a Post</h2>
+    <p style="font-size:var(--font-size-lg); opacity:0.85; margin-bottom:2rem; max-width:480px; margin-inline:auto;">
+      Join 5,200+ readers who get fresh articles delivered to their inbox every week.
+    </p>
+    <form class="newsletter-form" novalidate style="max-width:420px; margin-inline:auto; display:flex; gap:0.75rem;">
+      <input type="email" class="newsletter-input" placeholder="Enter your email…" aria-label="Email address" required style="flex:1;">
+      <button type="submit" class="btn" style="background:#fff;color:var(--color-primary);font-weight:700;padding:0.75rem 1.5rem;border-radius:var(--radius-md);flex-shrink:0;">Subscribe</button>
+    </form>
+    <p style="font-size:var(--font-size-xs); opacity:0.6; margin-top:1rem;">No spam. Unsubscribe any time.</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="logo-icon" aria-hidden="true">✍</div>BlogForge</div>
+        <p class="footer-tagline">A modern blog about technology, design, and ideas worth sharing.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="footer-social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="footer-social-link" aria-label="RSS">📡</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Explore</h3>
+        <div class="footer-links">
+          <a href="index.html"    class="footer-link">Home</a>
+          <a href="category.html" class="footer-link">All Articles</a>
+          <a href="about.html"    class="footer-link">About</a>
+          <a href="contact.html"  class="footer-link">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Categories</h3>
+        <div class="footer-links">
+          <a href="category.html?cat=technology" class="footer-link">Technology</a>
+          <a href="category.html?cat=design"     class="footer-link">Design</a>
+          <a href="category.html?cat=business"   class="footer-link">Business</a>
+          <a href="category.html?cat=lifestyle"  class="footer-link">Lifestyle</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Stay Updated</h3>
+        <p class="footer-newsletter-desc">Get the latest posts in your inbox.</p>
+        <form class="footer-newsletter-form newsletter-form" novalidate>
+          <input type="email" class="footer-newsletter-input" placeholder="Email address" aria-label="Email" required>
+          <button type="submit" class="footer-newsletter-btn">Go</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="color:rgba(255,255,255,0.45)">© 2025 BlogForge. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy</a>
+        <a href="#" class="footer-bottom-link">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+<script>
+(function () {
+  const form    = document.getElementById('contact-form');
+  const message = document.getElementById('contact-form-message');
+  const submit  = document.getElementById('contact-submit');
+  if (!form) return;
+
+  function showMsg(text, type) {
+    message.textContent = text;
+    message.className   = 'form-message form-message-' + type;
+    message.classList.remove('hidden');
+    message.scrollIntoView({ behavior:'smooth', block:'nearest' });
+    setTimeout(() => message.classList.add('hidden'), 6000);
+  }
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const name    = form.querySelector('#contact-name').value.trim();
+    const email   = form.querySelector('#contact-email').value.trim();
+    const subject = form.querySelector('#contact-subject').value;
+    const msg     = form.querySelector('#contact-message').value.trim();
+    const consent = form.querySelector('#contact-consent').checked;
+
+    if (!name)    { showMsg('Please enter your name.', 'error'); return; }
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showMsg('Please enter a valid email.', 'error'); return; }
+    if (!subject) { showMsg('Please select a subject.', 'error'); return; }
+    if (!msg)     { showMsg('Please write a message.', 'error'); return; }
+    if (!consent) { showMsg('Please agree to the Privacy Policy to continue.', 'error'); return; }
+
+    submit.disabled     = true;
+    submit.textContent  = '⏳ Sending…';
+
+    setTimeout(() => {
+      showMsg('✅ Message sent! I\'ll be in touch within 1–2 business days.', 'success');
+      form.reset();
+      submit.disabled    = false;
+      submit.innerHTML   = 'Send Message ✉️';
+    }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
